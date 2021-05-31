@@ -109,6 +109,11 @@ http/[HOST]/api/people/:USER_ID/followers
 #### Response Body Payload
 [`User[]`](Entities#User-entity) 
 
+| Features                                                                                   |
+| ------------------------------------------------------------------------------------------ |
+| [Querying with specific fields](endpoints-features#querying-with-specific-fields) feature. |
+
+
 A successful request is indicated by a `200 OK` HTTP status code.
 
 <br>
@@ -130,7 +135,9 @@ http/[HOST]/api/people/:USER_ID/followings
 #### Response Body Payload
 [`User[]`](Entities#User-entity) 
 
-**Note** This end point supports [Querying with specific fields](endpoints-features#querying-with-specific-fields) feature.
+| Features                                                                                   |
+| ------------------------------------------------------------------------------------------ |
+| [Querying with specific fields](endpoints-features#querying-with-specific-fields) feature. |
 
 A successful request is indicated by a `200 OK` HTTP status code.
 

@@ -1,4 +1,4 @@
-### [Overview](./home.md)
+### [Overview](Overview)
 ### API
 - [Authentication](authentication)
 - [People](people)
@@ -6,3 +6,4 @@
 ### Misc
 -  [Entities](entities)
 -  [Error Response](error-response)
+-  [Endpoints Features](endpoints-features)
