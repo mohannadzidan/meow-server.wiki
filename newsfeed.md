@@ -108,7 +108,7 @@ http/[HOST]/api/newsfeed/posts/:id
 | id       | Yes      | The post id |
 
 #### Response Body Payload
-[`Post`](#Post-entity)
+[`Post`](entities#Post-entity)
 
 A successful request is indicated by a `200 OK` HTTP status code.
 
@@ -171,7 +171,7 @@ http/[HOST]/api/newsfeed/:postId/comments:create
 | content       | string | The content of the comment |
 
 #### Response Body Payload
-[`Comment`](#Comment-entity)
+[`Comment`](entities#Comment-entity)
 
 A successful request is indicated by a `201 CREATED` HTTP status code.
 
@@ -232,7 +232,7 @@ http/[HOST]/api/newsfeed/:postId/comments/:commentId
 | commentId | Yes      | The id of the comment |
 
 #### Response Body Payload
-[`Comment`](#Comment-entity)
+[`Comment`](entities#Comment-entity)
 
 
 A successful request is indicated by a `200 OK` HTTP status code.
@@ -274,7 +274,7 @@ http/[HOST]/api/newsfeed/posts/:postId/comments
 | after     | Optional | 0         | limits the results to only comments created after this timestamp.  |
 
 #### Response Body Payload
-[`Comment[]`](#Comment-entity)
+[`Comment[]`](entities#Comment-entity)
 
 A successful request is indicated by a `200 OK` HTTP status code.
 

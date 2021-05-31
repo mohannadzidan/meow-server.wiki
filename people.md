@@ -80,7 +80,7 @@ http/[HOST]/api/people/:userId/posts
 | after     | Optional | 0         | limits the results to only posts created after this timestamp.  |
 
 #### Response Body Payload
-[`Post[]`](Entities#Post-entity) 
+[`Post[]`](entities#Post-entity) 
 
 A successful request is indicated by a `200 OK` HTTP status code.
 
