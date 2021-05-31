@@ -1,8 +1,8 @@
 ### [Overview](./home.md)
 ### API
-- [Authentication](./authentication.md)
-- [People](./people.md)
-- [Newsfeed](./newsfeed.md)
+- [Authentication](authentication)
+- [People](people.md)
+- [Newsfeed](newsfeed)
 ### Misc
--  [Entities](./entities.md)
--  [Error Response](./error-response.md)
+-  [Entities](entities)
+-  [Error Response](error-response)
