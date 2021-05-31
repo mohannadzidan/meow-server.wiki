@@ -1,7 +1,7 @@
 ### [Overview](./home.md)
 ### API
 - [Authentication](authentication)
-- [People](people.md)
+- [People](people)
 - [Newsfeed](newsfeed)
 ### Misc
 -  [Entities](entities)
