@@ -3,24 +3,25 @@ Table of Contents
 - [Overview](#overview)
 - [Sign up with email / password](#sign-up-with-email--password)
   - [Request Body Payload](#request-body-payload)
-  - [Response Body Payload `AuthResponse`](#response-body-payload-authresponse)
+  - [Response Body Payload](#response-body-payload)
   - [Error Codes](#error-codes)
 - [Sign in with email / password](#sign-in-with-email--password)
   - [Request Body Payload](#request-body-payload-1)
-  - [Response Body Payload `AuthResponse`](#response-body-payload-authresponse-1)
+  - [Response Body Payload](#response-body-payload-1)
   - [Error Codes](#error-codes-1)
 - [Exchange refresh token with an ID token](#exchange-refresh-token-with-an-id-token)
   - [Request Body Payload](#request-body-payload-2)
-  - [Response Body Payload `AuthResponse`](#response-body-payload-authresponse-2)
+  - [Response Body Payload](#response-body-payload-2)
   - [Error Codes](#error-codes-2)
 - [Get user data](#get-user-data)
   - [Request Body Payload](#request-body-payload-3)
-  - [Response Body Payload `User`](#response-body-payload-user)
+  - [Response Body Payload](#response-body-payload-3)
   - [Error Codes](#error-codes-3)
 - [Delete account](#delete-account)
   - [Request Body Payload](#request-body-payload-4)
   - [Error Codes](#error-codes-4)
-   
+
+
 ### Overview
 The authentication is done using JWT encoded id tokens, the token is sent with each request in the header `Authorization: Bearer <ACCESS_TOKEN>`. 
 Any request to an endpoint that requires authentication will fail if the id token is not specified, expired or invalid and the response will have `401 UNAUTHORIZED` HTTP status code.
@@ -48,7 +49,8 @@ http/[HOST]/api/auth/accounts:signUp
 | username      | string | The username for the account.      |
 | displayName   | string | The display name for the account.  |
 
-#### Response Body Payload [`AuthResponse`](Entities#AuthResponse-entity) 
+#### Response Body Payload
+[`AuthResponse`](Entities#AuthResponse-entity) 
 
 A successful request is indicated by a `201 CREATED` HTTP status code.
 
@@ -80,7 +82,8 @@ http/[HOST]/api/auth/accounts:signInWithPassword
 | email         | string | The email the user signing in with |
 | password      | string | The password for the account.      |
 
-#### Response Body Payload [`AuthResponse`](Entities#AuthResponse-entity) 
+#### Response Body Payload
+[`AuthResponse`](Entities#AuthResponse-entity) 
 
 A successful request is indicated by a `200 OK` HTTP status code.
 
@@ -109,7 +112,8 @@ http/[HOST]/api/auth/token:refresh
 | ------------- | ------ | ------------------- |
 | refreshToken  | string | Auth refresh token. |
 
-#### Response Body Payload [`AuthResponse`](Entities#AuthResponse-entity)
+#### Response Body Payload
+[`AuthResponse`](Entities#AuthResponse-entity)
 
 A successful request is indicated by a `200 OK` HTTP status code.
 
@@ -138,7 +142,8 @@ http/[HOST]/api/auth/accounts:lookup
 | ------------- | ------ | ---------------------------- |
 | idToken       | string | The ID token of the account. |
 
-#### Response Body Payload [`User`](Entities#User-entity) 
+#### Response Body Payload
+[`User`](Entities#User-entity) 
 
 A successful request is indicated by a `200 OK` HTTP status code. The response will contain all the user information associated with the account.
 
