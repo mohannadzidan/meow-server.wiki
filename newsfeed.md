@@ -28,6 +28,10 @@ Table of Contents
   - [Query parameters](#query-parameters-1)
   - [Response Body Payload](#response-body-payload-3)
   - [Error Codes](#error-codes-7)
+- [Like a post](#like-a-post)
+  - [Path variables](#path-variables-3)
+  - [Response Body Payload](#response-body-payload-4)
+  - [Error Codes](#error-codes-8)
 
 ### Overview
 The following API endpoints can be used to perform CRUD operations on posts and comments
@@ -287,3 +291,43 @@ A successful request is indicated by a `200 OK` HTTP status code.
 
 <br>
 
+
+<br>
+
+### Like a post
+You can toggle like state of a post by issuing an HTTP POST request to the Newsfeed `posts:like` endpoint
+
+**Authentication**
+Required
+
+**Method**
+POST
+
+**Content-Type**
+application/json
+
+**Endpoint**
+```
+http/[HOST]/api/newsfeed/posts:like/:postId
+```
+ 
+#### Path variables
+| Variable | Required | Description        |
+| -------- | -------- | ------------------ |
+| postId   | Yes      | The id of the post |
+
+#### Response Body Payload
+| Property Name | Type    | Description                                   |
+| ------------- | ------- | --------------------------------------------- |
+| liked         | boolean | Is this post liked by the authenticating user |
+| likeCount     | number  | The new likes count                           |
+
+A successful request is indicated by a `201 OK` HTTP status code.
+
+
+#### Error Codes
+| Code             | Description                                       |
+| ---------------- | ------------------------------------------------- |
+| ID_TOKEN_EXPIRED | Indicates that the id token needs to be refreshed |
+| ID_TOKEN_INVALID | Indicates that the id is invalid.                 |
+| POST_NOT_FOUND   | _self-explanatory_                                |
